@@ -8,3 +8,5 @@ use Framework\Module\Baz;
 ```
 In PHP 7:
 ```
+use Framework\Module\{Foo, Bar, Baz};
+```
